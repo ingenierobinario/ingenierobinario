@@ -1,10 +1,11 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portada-dark.svg"><img alt="Alexander Deroui, @ingenierobinario. MuleSoft Developer y Architect, fundador de Ingeniero Binario y creador de contenido tech. Más de 150 mil seguidores en Instagram, más de 13 mil en YouTube y más de 3.000 alumnos." src="./assets/portada-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/portada-m.svg"><img alt="Alexander Deroui, @ingenierobinario. MuleSoft Developer y Architect, fundador de Ingeniero Binario y creador de contenido tech. Más de 200.000 seguidores en mi comunidad, sumando todas las redes." src="./assets/portada.svg" width="100%"></picture>
 
 <p align="center">
-<a href="https://www.instagram.com/ingenierobinario/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/red-instagram-dark.svg"><img alt="Instagram" src="./assets/red-instagram-light.svg" height="46"></picture></a>
-<a href="https://www.youtube.com/@ingenierobinario"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/red-youtube-dark.svg"><img alt="YouTube" src="./assets/red-youtube-light.svg" height="46"></picture></a>
-<a href="https://linkedin.com/in/alexander-deroui-villar-66297ba7"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/red-linkedin-dark.svg"><img alt="LinkedIn" src="./assets/red-linkedin-light.svg" height="46"></picture></a>
-<a href="https://training.ingenierobinario.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/red-web-dark.svg"><img alt="Web del training" src="./assets/red-web-light.svg" height="46"></picture></a>
+<a href="https://www.instagram.com/ingenierobinario/"><img alt="Instagram: 154 mil seguidores" src="./assets/red-instagram.svg"></a>
+<a href="https://www.tiktok.com/@ingenierobinario"><img alt="TikTok: 16 mil seguidores" src="./assets/red-tiktok.svg"></a>
+<a href="https://www.facebook.com/ingenierobinario/"><img alt="Facebook: 15,5 mil seguidores" src="./assets/red-facebook.svg"></a>
+<a href="https://www.youtube.com/@ingenierobinario"><img alt="YouTube: 13,8 mil suscriptores" src="./assets/red-youtube.svg"></a>
+<a href="https://linkedin.com/in/alexander-deroui-villar-66297ba7"><img alt="LinkedIn: 2 mil seguidores" src="./assets/red-linkedin.svg"></a>
 </p>
 
 Soy Alex. Conecto sistemas de grandes empresas con APIs y enseño a hacerlo, en español. Hace unos años trabajaba de noche revisando copias de seguridad, algo que podía hacer una máquina. Lo dejé, acepté ganar menos al principio y me puse a aprender de verdad.
@@ -13,55 +14,46 @@ Hoy trabajo en remoto como MuleSoft Developer y Architect, dirijo [Ingeniero Bin
 
 ### Hacia dónde voy
 
-<a href="https://training.ingenierobinario.com/newsletter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-fde-dark.svg"><img alt="Forward Deployed Engineer: el ingeniero que entra en la empresa, entiende sus procesos y pone la IA a funcionar con los sistemas que ya tiene. Curso en español en preparación." src="./assets/tarjeta-fde-light.svg" width="100%"></picture></a>
-
-¿Quieres enterarte cuando abra? Lo contaré primero en la [newsletter](https://training.ingenierobinario.com/newsletter).
+<a href="https://training.ingenierobinario.com/newsletter"><picture><source media="(max-width: 600px)" srcset="./assets/fde-m.svg"><img alt="Forward Deployed Engineer, próximo curso: el ingeniero que entra en la empresa, entiende el proceso y conecta la IA a sus sistemas. Avísame cuando abra." src="./assets/fde.svg" width="100%"></picture></a>
 
 ### Aprende conmigo
 
-<a href="https://training.ingenierobinario.com/training-mulesoft-developer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-training-dark.svg"><img alt="Training MuleSoft Developer: de cero a MuleSoft Developer en español, con proyecto real, sesiones en directo, comunidad y preparación de la certificación." src="./assets/tarjeta-training-light.svg" width="100%"></picture></a>
+<a href="https://training.ingenierobinario.com/training-mulesoft-developer"><picture><source media="(max-width: 600px)" srcset="./assets/training-m.svg"><img alt="Training MuleSoft Developer: de cero a MuleSoft Developer en español, con un proyecto real, sesiones en directo, comunidad y preparación de la certificación. Más de 3.000 alumnos." src="./assets/training.svg" width="100%"></picture></a>
 
-**Gratis, para empezar hoy**
+Y gratis: vídeos en [YouTube](https://www.youtube.com/@ingenierobinario), programación y carrera casi a diario en [Instagram](https://www.instagram.com/ingenierobinario/) y lo último en tecnología en la [newsletter](https://training.ingenierobinario.com/newsletter).
 
-- [YouTube](https://www.youtube.com/@ingenierobinario): vídeos de APIs, integración e IA aplicada
-- [Instagram](https://www.instagram.com/ingenierobinario/): programación, carrera y herramientas, casi a diario
-- [Newsletter](https://training.ingenierobinario.com/newsletter): lo último en tecnología, en tu correo
+### Lo que construyo
+
+Colonia y Business Stack son productos de pago y su código no está abierto, pero así se ven por dentro.
+
+<a href="https://colonia.ingenierobinario.com/"><picture><source media="(max-width: 600px)" srcset="./assets/colonia-m.svg"><img alt="Colonia, producto de pago: un equipo de agentes de IA que trabaja en tu propio ordenador y no envía nada sin tu sí. Windows, Mac y Linux." src="./assets/colonia.svg" width="100%"></picture></a>
+
+<a href="https://leadmatch-lab.ingenierobinario.com/business-stack"><picture><source media="(max-width: 600px)" srcset="./assets/business-stack-m.svg"><img alt="Business Stack, producto de pago: WhatsApp, Instagram y Facebook en una sola bandeja, con CRM, automatizaciones, publicación en redes y métricas." src="./assets/business-stack.svg" width="100%"></picture></a>
+
+<a href="https://chromewebstore.google.com/detail/fluxmule/imnkaohplcoblbkccemmdbbpbnenhjec"><picture><source media="(max-width: 600px)" srcset="./assets/fluxmule-m.svg"><img alt="FluxMule, extensión de Chrome: diseña, edita y despliega aplicaciones MuleSoft desde el navegador, sobre GitHub y Azure DevOps." src="./assets/fluxmule.svg" width="100%"></picture></a>
+
+**Y también**
+
+- [LeadMatch Autopost](https://github.com/ingenierobinario/leadmatch-autopost): crea carruseles con IA y los publica en tus redes desde Claude. De pago.
+- **GoMailer**: servidor de envío de correo propio, en Go. En desarrollo, a partir de un proyecto abierto (MIT) de Arthav Jain.
+- [digital-curl](https://github.com/ingenierobinario/digital-curl): pruebas de API con scripts y curl. Código abierto.
+- [vimeo-mcp](https://github.com/ingenierobinario/vimeo-mcp): servidor MCP para Vimeo. Código abierto.
 
 ### MuleSoft y APIs
 
-<a href="https://chromewebstore.google.com/detail/fluxmule/imnkaohplcoblbkccemmdbbpbnenhjec"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-fluxmule-dark.svg"><img alt="FluxMule, extensión de Chrome: diseña, edita y despliega aplicaciones MuleSoft desde el navegador, sobre GitHub y Azure DevOps." src="./assets/tarjeta-fluxmule-light.svg" width="100%"></picture></a>
+La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes, en otra cuenta de GitHub. Sumando las dos, llevo más de 16.000 contribuciones desde 2021.
 
-La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes, en otra cuenta de GitHub. Sumando las dos, llevo más de 16.000 contribuciones desde 2021:
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/actividad-dark.svg"><img alt="Contribuciones en GitHub por año, sumando la cuenta de trabajo para clientes y esta. 2021: 448. 2022: 1.961. 2023: 1.766. 2024: 3.549. 2025: 2.240. 2026: 6.488." src="./assets/actividad-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/actividad-m.svg"><img alt="Contribuciones en GitHub por año, sumando la cuenta de trabajo para clientes y esta. 2021: 448. 2022: 1.961. 2023: 1.766. 2024: 3.549. 2025: 2.240. 2026: 6.488." src="./assets/actividad.svg" width="100%"></picture>
 
 <sub>Datos públicos de GitHub de mis dos cuentas, a 27 de diciembre de 2026.</sub>
 
-Lo que he hecho en esta cuenta:
-
-| Año | Proyecto |
+| Año | En esta cuenta |
 | --- | --- |
 | 2021 | [Interfaz para la API de Discord](https://github.com/ingenierobinario/github-packages) |
 | 2022 | API de vuelos en Mule 4 |
 | 2024 | [Shopify Experience API](https://github.com/ingenierobinario/ib-e-shopify), Salesforce System API y su [dominio Mule compartido](https://github.com/ingenierobinario/ingenierobinario-domain) |
 | 2026 | FluxMule, nueva versión de la Salesforce System API y la API de vuelos del training |
 
-### Lo que construyo
-
-Los productos de pago no tienen el código abierto, pero así se ven por dentro.
-
-<a href="https://colonia.ingenierobinario.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-colonia-dark.svg"><img alt="Colonia, producto de pago: un equipo de agentes de IA que trabaja en tu propio ordenador y no envía nada sin tu sí. Windows, Mac y Linux." src="./assets/tarjeta-colonia-light.svg" width="100%"></picture></a>
-
-<a href="https://leadmatch-lab.ingenierobinario.com/business-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-business-stack-dark.svg"><img alt="Business Stack, producto de pago: WhatsApp, Instagram y Facebook en una sola bandeja, con CRM, automatizaciones, publicación en redes y métricas." src="./assets/tarjeta-business-stack-light.svg" width="100%"></picture></a>
-
-<a href="https://github.com/ingenierobinario/leadmatch-autopost"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-autopost-dark.svg"><img alt="LeadMatch Autopost, producto de pago: genera carruseles con IA y los publica en tus redes a la vez, desde Claude." src="./assets/tarjeta-autopost-light.svg" width="100%"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-gomailer-dark.svg"><img alt="GoMailer, en desarrollo: servidor de envío de correo propio en Go, con colas, reintentos, bajas, panel web y MCP." src="./assets/tarjeta-gomailer-light.svg" width="100%"></picture>
-
-<sub>GoMailer parte de un proyecto abierto (MIT) de Arthav Jain.</sub>
-
-**Código abierto:** [digital-curl](https://github.com/ingenierobinario/digital-curl), pruebas de API con scripts y curl, y [vimeo-mcp](https://github.com/ingenierobinario/vimeo-mcp), un servidor MCP para Vimeo.
-
 ### Con qué trabajo
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img alt="MuleSoft, Salesforce, Node.js, TypeScript, PostgreSQL, Docker, Claude y MCP." src="./assets/stack-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/stack-m.svg"><img alt="MuleSoft, Salesforce, Node.js, TypeScript, PostgreSQL, Docker, Claude y MCP." src="./assets/stack.svg" width="100%"></picture>
