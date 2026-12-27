@@ -52,13 +52,13 @@ Colonia y Business Stack son productos de pago y su código no está abierto, pe
 
 ### MuleSoft y APIs
 
-La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes, en otra cuenta de GitHub. Sumando las dos, llevo más de 16.000 contribuciones desde 2021.
+La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes, en mi cuenta de trabajo. Sumando las dos, llevo más de 16.000 contribuciones desde 2021.
 
 {pic("actividad", "Contribuciones en GitHub por año, sumando la cuenta de trabajo para clientes y esta. 2021: 448. 2022: 1.961. 2023: 1.766. 2024: 3.549. 2025: 2.240. 2026: 6.488.")}
 
-<sub>Datos públicos de GitHub de mis dos cuentas, a 27 de diciembre de 2026.</sub>
+<sub>Datos públicos de GitHub de mis dos cuentas, a 27 de diciembre de 2026. El calendario de este perfil incluye las contribuciones de la cuenta de trabajo de 2021 a 2025, cada una en su día.</sub>
 
-| Año | En esta cuenta |
+| Año | Proyectos en esta cuenta |
 | --- | --- |
 | 2021 | [Interfaz para la API de Discord](https://github.com/ingenierobinario/github-packages) |
 | 2022 | API de vuelos en Mule 4 |
