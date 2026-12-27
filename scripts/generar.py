@@ -7,8 +7,8 @@ b64 = lambda p: base64.b64encode((R / p).read_bytes()).decode()
 FONT = "".join(f"@font-face{{font-family:Inter;font-weight:{w};src:url(data:font/woff2;base64,{b64(f'fuentes/inter-{w}.woff2')}) format('woff2')}}" for w in (400, 600, 800))
 icon = lambda n: re.search(r'<path d="([^"]+)"', (R / f"iconos/ic-{n}.svg").read_text()).group(1)
 T = {
- "light": dict(bg="#ffffff", line="#d5dbe5", ink="#0b1b33", soft="#4c5a70", blue="#0f62e6", tint="#eaf2ff", amber="#8a5200", amberbg="#fff1d6"),
- "dark":  dict(bg="#0d1626", line="#28374f", ink="#f2f6fc", soft="#a9b7cc", blue="#6aa8ff", tint="#16294a", amber="#ffc45c", amberbg="#3a2a0c"),
+ "light": dict(t="light", own="#d97706", work="#0f62e6", bg="#ffffff", line="#d5dbe5", ink="#0b1b33", soft="#4c5a70", blue="#0f62e6", tint="#eaf2ff", amber="#8a5200", amberbg="#fff1d6"),
+ "dark":  dict(t="dark", own="#d97706", work="#3b82f6", bg="#0d1626", line="#28374f", ink="#f2f6fc", soft="#a9b7cc", blue="#6aa8ff", tint="#16294a", amber="#ffc45c", amberbg="#3a2a0c"),
 }
 e = html.escape
 def txt(x, y, s, size, color, w=400, anchor="start"):
@@ -59,20 +59,43 @@ def tarjeta(tit, lineas, etiqueta, ambar=False, shot=None):
         for i, l in enumerate(lineas): b += txt(34, 106 + 30 * i, l, 21, c["soft"])
         if shot:
             n, w, h, iw, ih = shot
-            b += f'<clipPath id="s"><rect x="34" y="{Y}" width="692" height="{sh}" rx="12"/></clipPath><g clip-path="url(#s)"><svg x="34" y="{Y}" width="692" height="{sh}" viewBox="0 0 {w} {h}"><image width="{iw}" height="{ih}" href="data:image/jpeg;base64,{b64(f"capturas/{n}.jpg")}"/></svg></g>'
+            foto = f"capturas/{n}.jpg"
+            if not (R / foto).exists(): foto = f"capturas/{n}-" + c["t"] + ".jpg"
+            b += f'<clipPath id="s"><rect x="34" y="{Y}" width="692" height="{sh}" rx="12"/></clipPath><g clip-path="url(#s)"><svg x="34" y="{Y}" width="692" height="{sh}" viewBox="0 0 {w} {h}"><image width="{iw}" height="{ih}" href="data:image/jpeg;base64,{b64(foto)}"/></svg></g>'
             b += f'<rect x="34" y="{Y}" width="692" height="{sh}" rx="12" fill="none" stroke="{c["line"]}" stroke-width="2"/>'
         return b
     return H, f
 for n, *a in (
  ("fde", "Forward Deployed Engineer", ["El ingeniero que entra en la empresa, entiende sus procesos y pone", "la IA a funcionar con los sistemas que ya tiene. Preparo un curso", "en español para llegar ahí desde el backend y la integración."], "Curso en preparación", True),
  ("training", "Training MuleSoft Developer", ["De cero a MuleSoft Developer en español: un proyecto real,", "sesiones en directo, comunidad y preparación de la certificación."], "Formación"),
- ("colonia", "Colonia", ["Un equipo de agentes de IA que trabaja en tu propio ordenador.", "Lee tu correo y tus chats, prepara el día y no envía nada sin tu sí.", "Windows, Mac y Linux."], "Producto de pago", False, ("colonia", 1400, 800, 1400, 875)),
- ("business-stack", "Business Stack", ["WhatsApp, Instagram y Facebook en una sola bandeja, con CRM,", "automatizaciones, publicación en redes y métricas.", "Cada cliente, con su propio servidor y su propia base de datos."], "Producto de pago", False, ("business-stack", 881, 440, 1500, 869)),
+ ("colonia", "Colonia", ["Un equipo de agentes de IA que trabaja en tu propio ordenador.", "Lee tu correo y tus chats, prepara el día y no envía nada sin tu sí.", "Windows, Mac y Linux."], "Producto de pago", False, ("colonia", 1440, 900, 1440, 900)),
+ ("business-stack", "Business Stack", ["WhatsApp, Instagram y Facebook en una sola bandeja, con CRM,", "automatizaciones, publicación en redes y métricas.", "Cada cliente, con su propio servidor y su propia base de datos."], "Producto de pago", False, ("business-stack", 1440, 900, 1440, 900)),
  ("fluxmule", "FluxMule", ["Diseña, edita y despliega aplicaciones MuleSoft desde el", "navegador, sobre GitHub y Azure DevOps."], "Extensión de Chrome", False, ("fluxmule", 1280, 640, 1280, 800)),
  ("gomailer", "GoMailer", ["Servidor de envío de correo propio, en Go: colas, reintentos, bajas,", "panel web y MCP para manejarlo desde un asistente de IA."], "En desarrollo", True, ("gomailer", 1300, 610, 1300, 914)),
  ("autopost", "LeadMatch Autopost", ["Genera carruseles con IA y los publica en tus redes a la vez,", "a mano o de forma programada, desde Claude."], "Producto de pago"),
 ):
     H, f = tarjeta(*a); save(f"tarjeta-{n}", 760, H, a[0], f)
+
+# Contribuciones que GitHub muestra en público (27-dic-2026): cuenta de trabajo con clientes y esta cuenta.
+ACT = [(2021, 436, 12), (2022, 1953, 8), (2023, 1762, 4), (2024, 3507, 42), (2025, 2240, 0), (2026, 1851, 4637)]
+def actividad(c):
+    base, alto, tope = 372, 236, 6500
+    mil = lambda n: f"{n:,}".replace(",", ".")
+    b = f'<rect x="1" y="1" width="758" height="428" rx="18" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>'
+    b += txt(34, 54, "Mi actividad en GitHub, año a año", 26, c["ink"], 800)
+    for x, k, l in ((34, "work", "Trabajo para clientes"), (276, "own", "Proyectos propios")):
+        b += f'<rect x="{x}" y="77" width="16" height="16" rx="4" fill="{c[k]}"/>' + txt(x + 26, 92, l, 19, c["soft"])
+    b += f'<path d="M34 {base}H726" stroke="{c["line"]}" stroke-width="2"/>'
+    for i, (y, w, o) in enumerate(ACT):
+        x, cx = 34 + i * 115.3 + 26, 34 + i * 115.3 + 57.6
+        hw, ho = w / tope * alto, o / tope * alto
+        r = lambda top, h, k, red: f'<path fill="{c[k]}" d="M{x:.1f} {top+h:.1f}V{top+red:.1f}q0 -{red} {red} -{red}h{63.2-2*red:.1f}q{red} 0 {red} {red}V{top+h:.1f}z"/>'
+        b += r(base - 1 - hw, hw, "work", 0 if ho > 3 else 4)
+        top = base - 1 - hw
+        if ho > 3: b += r(top - 2 - ho, ho, "own", 4); top -= 2 + ho
+        b += txt(round(cx, 1), round(top - 10, 1), mil(w + o), 20, c["ink"], 600, "middle") + txt(round(cx, 1), base + 30, str(y), 19, c["soft"], 400, "middle")
+    return b
+save("actividad", 760, 430, "Contribuciones en GitHub por año", actividad)
 
 ST = [("mulesoft", "MuleSoft"), ("salesforce", "Salesforce"), ("nodedotjs", "Node.js"), ("typescript", "TypeScript"), ("postgresql", "PostgreSQL"), ("docker", "Docker"), ("claude", "Claude"), ("modelcontextprotocol", "MCP")]
 def stack(c):

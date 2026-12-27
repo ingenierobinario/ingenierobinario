@@ -31,7 +31,13 @@ Hoy trabajo en remoto como MuleSoft Developer y Architect, dirijo [Ingeniero Bin
 
 <a href="https://chromewebstore.google.com/detail/fluxmule/imnkaohplcoblbkccemmdbbpbnenhjec"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-fluxmule-dark.svg"><img alt="FluxMule, extensión de Chrome: diseña, edita y despliega aplicaciones MuleSoft desde el navegador, sobre GitHub y Azure DevOps." src="./assets/tarjeta-fluxmule-light.svg" width="100%"></picture></a>
 
-La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes. Esto es lo que he hecho en esta cuenta:
+La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes, en otra cuenta de GitHub. Sumando las dos, llevo más de 16.000 contribuciones desde 2021:
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/actividad-dark.svg"><img alt="Contribuciones en GitHub por año, sumando la cuenta de trabajo para clientes y esta. 2021: 448. 2022: 1.961. 2023: 1.766. 2024: 3.549. 2025: 2.240. 2026: 6.488." src="./assets/actividad-light.svg" width="100%"></picture>
+
+<sub>Datos públicos de GitHub de mis dos cuentas, a 27 de diciembre de 2026.</sub>
+
+Lo que he hecho en esta cuenta:
 
 | Año | Proyecto |
 | --- | --- |
