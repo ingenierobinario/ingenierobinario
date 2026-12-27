@@ -12,7 +12,7 @@ RED = {
  "youtube": ("https://www.youtube.com/@ingenierobinario", "YouTube: 13,8 mil suscriptores"),
  "linkedin": ("https://linkedin.com/in/alexander-deroui-villar-66297ba7", "LinkedIn: 2 mil seguidores"),
 }
-redes = "\n".join(a(u, f'<img alt="{t}" src="./assets/red-{n}.svg">') for n, (u, t) in RED.items())
+redes = "\n".join(a(u, f'<picture><source media="(max-width: 600px)" srcset="./assets/red-{n}-m.svg"><img alt="{t}" src="./assets/red-{n}.svg"></picture>') for n, (u, t) in RED.items())
 md = f'''{pic("portada", "Alexander Deroui, @ingenierobinario. MuleSoft Developer y Architect, fundador de Ingeniero Binario y creador de contenido tech. Más de 200.000 seguidores en mi comunidad, sumando todas las redes.")}
 
 <p align="center">

@@ -1,11 +1,11 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/portada-m.svg"><img alt="Alexander Deroui, @ingenierobinario. MuleSoft Developer y Architect, fundador de Ingeniero Binario y creador de contenido tech. Más de 200.000 seguidores en mi comunidad, sumando todas las redes." src="./assets/portada.svg" width="100%"></picture>
 
 <p align="center">
-<a href="https://www.instagram.com/ingenierobinario/"><img alt="Instagram: 154 mil seguidores" src="./assets/red-instagram.svg"></a>
-<a href="https://www.tiktok.com/@ingenierobinario"><img alt="TikTok: 16 mil seguidores" src="./assets/red-tiktok.svg"></a>
-<a href="https://www.facebook.com/ingenierobinario/"><img alt="Facebook: 15,5 mil seguidores" src="./assets/red-facebook.svg"></a>
-<a href="https://www.youtube.com/@ingenierobinario"><img alt="YouTube: 13,8 mil suscriptores" src="./assets/red-youtube.svg"></a>
-<a href="https://linkedin.com/in/alexander-deroui-villar-66297ba7"><img alt="LinkedIn: 2 mil seguidores" src="./assets/red-linkedin.svg"></a>
+<a href="https://www.instagram.com/ingenierobinario/"><picture><source media="(max-width: 600px)" srcset="./assets/red-instagram-m.svg"><img alt="Instagram: 154 mil seguidores" src="./assets/red-instagram.svg"></picture></a>
+<a href="https://www.tiktok.com/@ingenierobinario"><picture><source media="(max-width: 600px)" srcset="./assets/red-tiktok-m.svg"><img alt="TikTok: 16 mil seguidores" src="./assets/red-tiktok.svg"></picture></a>
+<a href="https://www.facebook.com/ingenierobinario/"><picture><source media="(max-width: 600px)" srcset="./assets/red-facebook-m.svg"><img alt="Facebook: 15,5 mil seguidores" src="./assets/red-facebook.svg"></picture></a>
+<a href="https://www.youtube.com/@ingenierobinario"><picture><source media="(max-width: 600px)" srcset="./assets/red-youtube-m.svg"><img alt="YouTube: 13,8 mil suscriptores" src="./assets/red-youtube.svg"></picture></a>
+<a href="https://linkedin.com/in/alexander-deroui-villar-66297ba7"><picture><source media="(max-width: 600px)" srcset="./assets/red-linkedin-m.svg"><img alt="LinkedIn: 2 mil seguidores" src="./assets/red-linkedin.svg"></picture></a>
 </p>
 
 Soy Alex. Conecto sistemas de grandes empresas con APIs y enseño a hacerlo, en español. Hace unos años trabajaba de noche revisando copias de seguridad, algo que podía hacer una máquina. Lo dejé, acepté ganar menos al principio y me puse a aprender de verdad.

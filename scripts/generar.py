@@ -116,8 +116,9 @@ save("portada-m", 400, 660, TIT, b + bd)
 
 # ---------- Redes (seguidores a 27-dic-2026) ----------
 for i, (n, num, l) in enumerate((("instagram", "154 mil", "Instagram"), ("tiktok", "16 mil", "TikTok"), ("facebook", "15,5 mil", "Facebook"), ("youtube", "13,8 mil", "YouTube"), ("linkedin", "2 mil", "LinkedIn"))):
-    b = f'<rect x="1" y="1" width="158" height="86" rx="16" fill="{FONDO}" stroke="{LINEA}" stroke-width="2"/><rect x="1" y="1" width="158" height="86" rx="16" fill="{AZUL}" fill-opacity=".07" stroke="{CIAN}" stroke-opacity=".35" stroke-width="2" style="animation:enciende 7.5s ease-in-out {i*1.5}s infinite"/>'
-    save(f"red-{n}", 160, 88, f"{l}: {num} seguidores", b + ico(n, 16, 18, 22, CIAN) + txt(48, 38, num, 24, TINTA, 800) + txt(16, 70, l, 18, SUAVE))
+    for suf, w, h, t, xn in (("", 160, 88, 24, 48), ("-m", 134, 78, 20, 40)):
+        b = f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="16" fill="{FONDO}" stroke="{LINEA}" stroke-width="2"/><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="16" fill="{AZUL}" fill-opacity=".07" stroke="{CIAN}" stroke-opacity=".35" stroke-width="2" style="animation:enciende 7.5s ease-in-out {i*1.5}s infinite"/>'
+        save(f"red-{n}{suf}", w, h, f"{l}: {num} seguidores", b + ico(n, 14, 18, t - 2, CIAN) + txt(xn, 38 if not suf else 35, num, t, TINTA, 800) + txt(14, h - 18, l, 18 if not suf else 17, SUAVE))
 
 # ---------- Forward Deployed Engineer ----------
 GLIFO = {"empresa": "M4 21V5l8-3v19M12 9l8 3v9M2 21h20M7 8h2M7 12h2M7 16h2M15 14h2M15 18h2", "proceso": "M4 3h6v5H4zM14 16h6v5h-6zM14 3h6v5h-6zM10 5.500h4M17 8v8M7 8v10.500h7", "ia": "M7 7h10v10H7zM10 10h4v4h-4zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4"}
