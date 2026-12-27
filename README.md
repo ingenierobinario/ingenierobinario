@@ -27,13 +27,34 @@ Hoy trabajo en remoto como MuleSoft Developer y Architect, dirijo [Ingeniero Bin
 - [Instagram](https://www.instagram.com/ingenierobinario/): programación, carrera y herramientas, casi a diario
 - [Newsletter](https://training.ingenierobinario.com/newsletter): lo último en tecnología, en tu correo
 
+### MuleSoft y APIs
+
+<a href="https://chromewebstore.google.com/detail/fluxmule/imnkaohplcoblbkccemmdbbpbnenhjec"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-fluxmule-dark.svg"><img alt="FluxMule, extensión de Chrome: diseña, edita y despliega aplicaciones MuleSoft desde el navegador, sobre GitHub y Azure DevOps." src="./assets/tarjeta-fluxmule-light.svg" width="100%"></picture></a>
+
+La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes. Esto es lo que he hecho en esta cuenta:
+
+| Año | Proyecto |
+| --- | --- |
+| 2021 | [Interfaz para la API de Discord](https://github.com/ingenierobinario/github-packages) |
+| 2022 | API de vuelos en Mule 4 |
+| 2024 | [Shopify Experience API](https://github.com/ingenierobinario/ib-e-shopify), Salesforce System API y su [dominio Mule compartido](https://github.com/ingenierobinario/ingenierobinario-domain) |
+| 2026 | FluxMule, nueva versión de la Salesforce System API y la API de vuelos del training |
+
 ### Lo que construyo
 
-Son productos comerciales, así que su código no está en este GitHub.
+Los productos de pago no tienen el código abierto, pero así se ven por dentro.
 
 <a href="https://colonia.ingenierobinario.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-colonia-dark.svg"><img alt="Colonia, producto de pago: un equipo de agentes de IA que trabaja en tu propio ordenador y no envía nada sin tu sí. Windows, Mac y Linux." src="./assets/tarjeta-colonia-light.svg" width="100%"></picture></a>
 
 <a href="https://leadmatch-lab.ingenierobinario.com/business-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-business-stack-dark.svg"><img alt="Business Stack, producto de pago: WhatsApp, Instagram y Facebook en una sola bandeja, con CRM, automatizaciones, publicación en redes y métricas." src="./assets/tarjeta-business-stack-light.svg" width="100%"></picture></a>
+
+<a href="https://github.com/ingenierobinario/leadmatch-autopost"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-autopost-dark.svg"><img alt="LeadMatch Autopost, producto de pago: genera carruseles con IA y los publica en tus redes a la vez, desde Claude." src="./assets/tarjeta-autopost-light.svg" width="100%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tarjeta-gomailer-dark.svg"><img alt="GoMailer, en desarrollo: servidor de envío de correo propio en Go, con colas, reintentos, bajas, panel web y MCP." src="./assets/tarjeta-gomailer-light.svg" width="100%"></picture>
+
+<sub>GoMailer parte de un proyecto abierto (MIT) de Arthav Jain.</sub>
+
+**Código abierto:** [digital-curl](https://github.com/ingenierobinario/digital-curl), pruebas de API con scripts y curl, y [vimeo-mcp](https://github.com/ingenierobinario/vimeo-mcp), un servidor MCP para Vimeo.
 
 ### Con qué trabajo
 

@@ -36,13 +36,34 @@ Hoy trabajo en remoto como MuleSoft Developer y Architect, dirijo [Ingeniero Bin
 - [Instagram]({IG}): programación, carrera y herramientas, casi a diario
 - [Newsletter]({NL}): lo último en tecnología, en tu correo
 
+### MuleSoft y APIs
+
+{a("https://chromewebstore.google.com/detail/fluxmule/imnkaohplcoblbkccemmdbbpbnenhjec", pic("tarjeta-fluxmule", "FluxMule, extensión de Chrome: diseña, edita y despliega aplicaciones MuleSoft desde el navegador, sobre GitHub y Azure DevOps."))}
+
+La mayor parte de mi trabajo con MuleSoft está en repositorios privados de clientes. Esto es lo que he hecho en esta cuenta:
+
+| Año | Proyecto |
+| --- | --- |
+| 2021 | [Interfaz para la API de Discord](https://github.com/ingenierobinario/github-packages) |
+| 2022 | API de vuelos en Mule 4 |
+| 2024 | [Shopify Experience API](https://github.com/ingenierobinario/ib-e-shopify), Salesforce System API y su [dominio Mule compartido](https://github.com/ingenierobinario/ingenierobinario-domain) |
+| 2026 | FluxMule, nueva versión de la Salesforce System API y la API de vuelos del training |
+
 ### Lo que construyo
 
-Son productos comerciales, así que su código no está en este GitHub.
+Los productos de pago no tienen el código abierto, pero así se ven por dentro.
 
 {a("https://colonia.ingenierobinario.com/", pic("tarjeta-colonia", "Colonia, producto de pago: un equipo de agentes de IA que trabaja en tu propio ordenador y no envía nada sin tu sí. Windows, Mac y Linux."))}
 
 {a("https://leadmatch-lab.ingenierobinario.com/business-stack", pic("tarjeta-business-stack", "Business Stack, producto de pago: WhatsApp, Instagram y Facebook en una sola bandeja, con CRM, automatizaciones, publicación en redes y métricas."))}
+
+{a("https://github.com/ingenierobinario/leadmatch-autopost", pic("tarjeta-autopost", "LeadMatch Autopost, producto de pago: genera carruseles con IA y los publica en tus redes a la vez, desde Claude."))}
+
+{pic("tarjeta-gomailer", "GoMailer, en desarrollo: servidor de envío de correo propio en Go, con colas, reintentos, bajas, panel web y MCP.")}
+
+<sub>GoMailer parte de un proyecto abierto (MIT) de Arthav Jain.</sub>
+
+**Código abierto:** [digital-curl](https://github.com/ingenierobinario/digital-curl), pruebas de API con scripts y curl, y [vimeo-mcp](https://github.com/ingenierobinario/vimeo-mcp), un servidor MCP para Vimeo.
 
 ### Con qué trabajo
 

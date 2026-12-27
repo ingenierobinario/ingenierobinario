@@ -45,8 +45,11 @@ def boton(ic, label, w):
 for n, ic, l, w in (("instagram", "instagram", "Instagram", 172), ("youtube", "youtube", "YouTube", 158), ("linkedin", "linkedin", "LinkedIn", 158), ("web", None, "Web del training", 198)):
     save(f"red-{n}", w, 56, l, boton(ic, l, w))
 
-def tarjeta(tit, lineas, etiqueta, ambar=False):
-    H = 116 + 30 * len(lineas)
+def tarjeta(tit, lineas, etiqueta, ambar=False, shot=None):
+    """shot = (captura, ancho y alto del recorte desde arriba a la izquierda, ancho y alto del original)"""
+    Y = 100 + 30 * len(lineas)
+    sh = round(692 * shot[2] / shot[1]) if shot else 0
+    H = Y + sh + 34 if shot else Y + 16
     def f(c):
         fg, bg = (c["amber"], c["amberbg"]) if ambar else (c["blue"], c["tint"])
         pw = round(len(etiqueta) * 10.2 + 36)
@@ -54,13 +57,20 @@ def tarjeta(tit, lineas, etiqueta, ambar=False):
         b += txt(34, 62, tit, 30, c["ink"], 800)
         b += f'<rect class="pill" x="{726-pw}" y="33" width="{pw}" height="38" rx="19" fill="{bg}"/>' + txt(726 - pw / 2, 59, etiqueta, 18, fg, 600, "middle")
         for i, l in enumerate(lineas): b += txt(34, 106 + 30 * i, l, 21, c["soft"])
+        if shot:
+            n, w, h, iw, ih = shot
+            b += f'<clipPath id="s"><rect x="34" y="{Y}" width="692" height="{sh}" rx="12"/></clipPath><g clip-path="url(#s)"><svg x="34" y="{Y}" width="692" height="{sh}" viewBox="0 0 {w} {h}"><image width="{iw}" height="{ih}" href="data:image/jpeg;base64,{b64(f"capturas/{n}.jpg")}"/></svg></g>'
+            b += f'<rect x="34" y="{Y}" width="692" height="{sh}" rx="12" fill="none" stroke="{c["line"]}" stroke-width="2"/>'
         return b
     return H, f
 for n, *a in (
  ("fde", "Forward Deployed Engineer", ["El ingeniero que entra en la empresa, entiende sus procesos y pone", "la IA a funcionar con los sistemas que ya tiene. Preparo un curso", "en español para llegar ahí desde el backend y la integración."], "Curso en preparación", True),
  ("training", "Training MuleSoft Developer", ["De cero a MuleSoft Developer en español: un proyecto real,", "sesiones en directo, comunidad y preparación de la certificación."], "Formación"),
- ("colonia", "Colonia", ["Un equipo de agentes de IA que trabaja en tu propio ordenador.", "Lee tu correo y tus chats, prepara el día y no envía nada sin tu sí.", "Windows, Mac y Linux."], "Producto de pago"),
- ("business-stack", "Business Stack", ["WhatsApp, Instagram y Facebook en una sola bandeja, con CRM,", "automatizaciones, publicación en redes y métricas.", "Cada cliente, con su propio servidor y su propia base de datos."], "Producto de pago"),
+ ("colonia", "Colonia", ["Un equipo de agentes de IA que trabaja en tu propio ordenador.", "Lee tu correo y tus chats, prepara el día y no envía nada sin tu sí.", "Windows, Mac y Linux."], "Producto de pago", False, ("colonia", 1400, 800, 1400, 875)),
+ ("business-stack", "Business Stack", ["WhatsApp, Instagram y Facebook en una sola bandeja, con CRM,", "automatizaciones, publicación en redes y métricas.", "Cada cliente, con su propio servidor y su propia base de datos."], "Producto de pago", False, ("business-stack", 881, 440, 1500, 869)),
+ ("fluxmule", "FluxMule", ["Diseña, edita y despliega aplicaciones MuleSoft desde el", "navegador, sobre GitHub y Azure DevOps."], "Extensión de Chrome", False, ("fluxmule", 1280, 640, 1280, 800)),
+ ("gomailer", "GoMailer", ["Servidor de envío de correo propio, en Go: colas, reintentos, bajas,", "panel web y MCP para manejarlo desde un asistente de IA."], "En desarrollo", True, ("gomailer", 1300, 610, 1300, 914)),
+ ("autopost", "LeadMatch Autopost", ["Genera carruseles con IA y los publica en tus redes a la vez,", "a mano o de forma programada, desde Claude."], "Producto de pago"),
 ):
     H, f = tarjeta(*a); save(f"tarjeta-{n}", 760, H, a[0], f)
 
